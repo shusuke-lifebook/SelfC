@@ -1,0 +1,9 @@
+{
+    // ワークベンチの設定
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorTheme": "Monokai",
+
+    // タブとインデント設定(Googleスタイルベース)
+    "editor.tabSize": 4,
+    "editor.insertSpaces": false,
+}
